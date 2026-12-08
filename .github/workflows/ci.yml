@@ -5,7 +5,7 @@ name: Test and build
 # a night when main has not moved since the last green run costs one short job.
 on:
   schedule:
-    - cron: '40 6 * * 1-5'
+    - cron: '40 6 * * 1'
   workflow_dispatch:
 jobs:
   quiet:
